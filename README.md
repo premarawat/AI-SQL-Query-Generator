@@ -135,7 +135,7 @@ Make sure you have installed:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/iammayankbhatt/QueryMind-AI.git
+git clone [https://github.com/premarawat/AI-SQL-Query-Generator]
 ```
 
 Move into the project folder:
